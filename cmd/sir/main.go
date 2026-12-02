@@ -20,7 +20,7 @@ import (
 )
 
 // version is set at build time via -ldflags "-X main.version=vX.Y.Z"
-var version = "v6.1.1"
+var version = "v6.1.2"
 
 func main() {
 	var (

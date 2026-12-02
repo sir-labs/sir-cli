@@ -4,6 +4,13 @@ All notable changes to sir-go are documented here.
 
 ---
 
+## [v6.1.2] — 2026-12-02
+
+### Fixed
+- **One-shot reports wrapping in narrow terminals** — `sir` fits the table to the terminal by shortening folder names or switching to a compact list. Redirected output still includes full folder names.
+
+---
+
 ## [v6.1.1] — 2026-09-13
 
 ### Fixed
